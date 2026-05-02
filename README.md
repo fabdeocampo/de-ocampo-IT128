@@ -1,1 +1,3 @@
-# de-ocampo-IT128
+Faye Antoinette De Ocampo
+ITS152L-FOPM01
+BSIT
